@@ -1,0 +1,1 @@
+enum ANGULAR_MODE {RAD, DEG, GRA};
