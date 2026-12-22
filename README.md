@@ -1,6 +1,6 @@
 # CalcOS - "Project Archimedes"
 
-###**Project incomplete; some functions contain bugs or are unfinished.!!**
+###**Project incomplete; some functions contain bugs or are unfinished.!!**###
 
 CalcOS is experimental scientific calculator firmware for an ESP32 DevKit. It combines a physical 6×6 keypad, a 320×240 TFT display, arithmetic and trigonometric expression evaluation, Wi-Fi scanning, a basic Bluetooth Low Energy service, and diagnostic display output.
 
