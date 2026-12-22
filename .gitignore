@@ -5,3 +5,4 @@ src/AI/ai_config.local.h
 .vscode/launch.json
 .vscode/ipch
 .vscode
+.DS_Store
